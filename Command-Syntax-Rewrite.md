@@ -10,7 +10,7 @@ The main thing I don't like is the whole "class" system. Unfortunately, I can't 
 
 I apologize if anything is unclear/missing.
 
-Note: the [*_SEL] prefixing actions allows the user to override the "current" window. Technically, `bspc window -f SEL` and `bspc window SEL -f` are equivalent but the second is more readable.
+Note: the [*_SEL] prefixing actions allows the user to override the "current" window. Technically, `window -f SEL` and `window SEL -f` are equivalent but the second is more readable.
 
 # Definitions
 
@@ -62,16 +62,16 @@ window  [WINDOW_SEL]    --focus|-f          [DESKTOP_SEL]
 
 ### Examples
 
-* Move window to the previous desktop and follow (focus): `bspc window -d prev -f`
-* Move window to the left monitor and make it full screen: `bspc window window -m left -t fullscreen=on`
-* Swap the focused window with the one on the left and follow: `bspc window -s left -f`
-* Horizontally split the focused window above the window to the right (requires change: moving preseled window into another activates the presel): `bspc window -f -p bottom -s right`
-* Focus the last focused window: `bspc window -f last`
-* Focus the next floating window of the same class: `bspc window -f next.floating.like`
-* Equivalent of `bspc pull left`: `bspc window --edge left pull`.
-* Equivalent of `bspc presel right .1`: `bspc window --presel right --ratio .1`.
-* Equivalent of `bspc fence_ratio right .3`: `bspc window --edge right .3`.
-* Equivalent of `bspc ratio .6`: `bspc window --ratio .6`.
+* Move window to the previous desktop and follow (focus): `window -d prev -f`
+* Move window to the left monitor and make it full screen: `window window -m left -t fullscreen=on`
+* Swap the focused window with the one on the left and follow: `window -s left -f`
+* Horizontally split the focused window above the window to the right (requires change: moving preseled window into another activates the presel): `window -f -p bottom -s right`
+* Focus the last focused window: `window -f last`
+* Focus the next floating window of the same class: `window -f next.floating.like`
+* Equivalent of `pull left`: `window --edge left pull`.
+* Equivalent of `presel right .1`: `window --presel right --ratio .1`.
+* Equivalent of `fence_ratio right .3`: `window --edge right .3`.
+* Equivalent of `ratio .6`: `window --ratio .6`.
 
 
 ## Query Command
