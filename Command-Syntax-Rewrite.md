@@ -150,8 +150,8 @@ Used to restore saved state (can be saved by making the appropriate queries.
 ### Spec
 
 ```
-restore --history|-h            FILE_PATH
-        --tree|-t               FILE_PATH // Equivalent to restore_layout but
+restore --history|-H            FILE_PATH
+        --tree|-T               FILE_PATH // Equivalent to restore_layout but
                                           // doesn't re-use the term 'layout'.
 ```
 
