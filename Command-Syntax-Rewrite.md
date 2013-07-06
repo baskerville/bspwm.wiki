@@ -22,7 +22,7 @@ CYCLE           := next|prev
 ROTATE          := clockwise|counter_clockwise|full_cycle
 FLIP            := horizontal|vertical
 
-WINDOW_SEL      := (CYCLE|DIR|biggest|focused|last)[.DESKTOP_CLASS] | <window_id>
+WINDOW_SEL      := (CYCLE|DIR|biggest|focused|last)[.WINDOW_CLASS] | <window_id>
 DESKTOP_SEL     := (CYCLE|focused|last)[.DESKTOP_CLASS] | <desktop_name>
 MONITOR_SEL     := (CYCLE|DIR|focused|last)[.DESKTOP_CLASS] | <monitor_name>
 ```
