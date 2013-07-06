@@ -63,7 +63,7 @@ window  [WINDOW_SEL]    --focus|-f          [DESKTOP_SEL]
 ### Examples
 
 * Move window to the previous desktop and follow (focus): `window -d prev -f`
-* Move window to the left monitor and make it full screen: `window window -m left -t fullscreen=on`
+* Move window to the left monitor and make it full screen: `window -m left -t fullscreen=on`
 * Swap the focused window with the one on the left and follow: `window -s left -f`
 * Horizontally split the focused window above the window to the right (requires change: moving preseled window into another activates the presel): `window -f -p down -s right`
 * Focus the last focused window: `window -f last`
