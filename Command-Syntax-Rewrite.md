@@ -132,10 +132,10 @@ desktop [DESKTOP_SEL]   --focus|-f          [DESKTOP_SEL]
 Act on a single monitor. Doesn't do much.
 
 ```
-monitor [MONITOR_SEL]   --focus              [MONITOR_SEL]
+monitor [MONITOR_SEL]   --focus|-f           [MONITOR_SEL]
                         --add-desktops|-a    <name>...
                         --remove-desktops|-r [<name>...]
-                        --pad                PADDING...
+                        --pad|-p             PADDING...
                         --rename|-n          <new_name>
 ```
 
@@ -199,8 +199,8 @@ Control pointer grabbing
 ### Spec
 
 ```
-pointer --track <x> <y>
-        --grab [focus|move|resize_side|resize_corner]
+pointer --track|-t <x> <y>
+        --grab|-g [focus|move|resize_side|resize_corner]
 ```
 
 ## Config Command
@@ -210,7 +210,7 @@ Shamelessly ripped from git.
 ### Spec
 
 ```
-config  [--unset]               key [value]
+config  [--unset|-u]               key [value]
 ```
 
 
