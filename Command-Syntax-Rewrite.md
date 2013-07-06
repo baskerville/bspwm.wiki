@@ -36,7 +36,7 @@ Window commands act on a single window. Flags can be arbitrarily combined (withi
 
 ### Spec
 ```
-window  [WINDOW_SEL]    --focus|-f          [DESKTOP_SEL]
+window  [WINDOW_SEL]    --focus|-f          [WINDOW_SEL]
                         --to-desktop|-d     DESKTOP_SEL
                         --to-monitor|-m     MONITOR_SEL
                         // Transplant window and adjust tree.
