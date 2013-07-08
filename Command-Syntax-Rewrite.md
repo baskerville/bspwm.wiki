@@ -10,7 +10,7 @@ The main thing I don't like is the whole "class" system. Unfortunately, I can't 
 
 I apologize if anything is unclear/missing.
 
-Note: the [*_SEL] prefixing actions allows the user to override the "current" window. Technically, `window -f SEL` and `window SEL -f` are equivalent but the second is more readable.
+Note: the [\*\_SEL] prefixing actions allows the user to override the "current" window. Technically, `window -f SEL` and `window SEL -f` are equivalent but the second is more readable.
 
 # Definitions
 
