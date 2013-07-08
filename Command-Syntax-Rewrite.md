@@ -4,7 +4,7 @@ The main concept is the selection language and the flipping of commands. Objects
 
 The commands are reversed when compared to the previous syntax. That is, the main command groups what is being acted on and the flags specify what actions should be taken. For me at least, this feels a lot more natural and useful (can specify multiple actions).
 
-The reserved words are: `next`, `prev`, `last`, `biggest`, `left`, `right`, `up`, `down`.
+The reserved words are: `left`, `right`, `up`, `down`, `next`, `prev`, `last`, `biggest`, `focused`.
 
 The main thing I don't like is the whole "class" system. Unfortunately, I can't think of a better way to do this. I can't use flags as the order/location of flags really shouldn't be important.
 
