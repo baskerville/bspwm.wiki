@@ -55,7 +55,7 @@ window  [WINDOW_SEL]    --focus|-f          [WINDOW_SEL]
                         --presel|-p         DIR|cancel
                             // Sets the ratio. Can be combined with --presel
                         --ratio|-r          RATIO
-                        --edge|-e           DIR,RATIO|pull|push
+                        --edge|-e           DIR RATIO|pull|push
                         --close|-c
                         --kill|-k
 ```
