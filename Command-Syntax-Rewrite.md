@@ -83,13 +83,50 @@ Returns a reasonable representation of the intersection of the requested type an
 ### Spec
 
 ```
-query   [--monitor|-m [MONITOR_SEL]  |  --desktop|-d [DESKTOP_SEL]  |  --window|-w WINDOW_SEL] \
+query   [--monitor|-m [MONITOR_SEL]  |  --desktop|-d [DESKTOP_SEL]  |  --window|-w [WINDOW_SEL]] \
             --windows|-W        // List matching windows
             --desktops|-D       // List matching desktops
             --monitors|-M       // List matching monitors
             --tree|-T           // Print tree rooted at query
             --history|-H        // Print the history as it relates to the query
 ```
+### Definition
+
+Command | Returns
+--------|--------
+-W | all windows
+-W -m | all windows on the current monitor
+-W -m M | all windows on M
+-W -d | all windows on the current desktop
+-W -d D | all windows on D
+-W -w | id of the focused window (if any)
+-W -w W | id of W (if it exists)
+-D | all desktops (Also lists containing monitors)
+-D -m | desktops on the current monitor
+-D -m M | desktops on M
+-D -d | name of the focused desktop
+-D -d D | name of D (if it exists)
+-D -w | the desktop containing the focused window
+-D -w W | the desktop containing window W
+-M | all monitors
+-M -d | the monitor containing the current desktop
+-M -d D | the monitor containing D
+-M -m | the name of the current monitor
+-M -m M | the name of M
+-M -w | the name of the monitor containing the focused window
+-M -w W | the name of the monitor containing W
+-T | the entire tree
+-T -m | the tree rooted at the focused monitor
+-T -m M | the tree rooted at M
+-T -d | the tree rooted at the focused desktop
+-T -d D | the tree rooted at D
+-T -w [W] | nonsensical/does window W exist in the tree?
+-H | the window history across all monitors/desktops
+-H -m | the window history for the current monitor
+-H -m M | the window history for M
+-H -d | the window history for the current desktop
+-H -d D | the window history for D
+-H -w [W] | nonsensical / Could give the monitor/desktop history of a window
 
 ### Examples:
 
