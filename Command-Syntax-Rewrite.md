@@ -64,7 +64,7 @@ window  [WINDOW_SEL]    --focus|-f          [WINDOW_SEL]
 
 * Move window to the previous desktop and follow (focus): `window -d prev -f`
 * Move window to the left monitor and make it full screen: `window -m left -t fullscreen=on`
-* Swap the focused window with the one on the left and follow: `window -s left -f`
+* Swap the focused window with the one on the left: `window -s left`
 * Horizontally split the focused window above the window to the right (requires change: moving preseled window into another activates the presel): `window -f -p down -s right`
 * Focus the last focused window: `window -f last`
 * Focus the next floating window of the same class: `window -f next.floating.like`
@@ -273,7 +273,8 @@ Current                                 | New
 `pad MONITOR_NAME ...`                  | `monitor MONITOR_NAME --pad ...`
 `focus DIR`                             | `window -f DIR`
 `shift DIR`                             | `window -s DIR -f`
-`swap [--keep-focus]`                   | `window -s last [-f]`
+`swap --keep-focus`                     | `window -s last`
+`swap`                                  | `window -s last -f last`
 `push DIR`                              | `window -e DIR push`
 `pull DIR`                              | `window -e DIR pull`
 `fence_ratio DIR RATIO`                 | `window -e DIR RATIO`
