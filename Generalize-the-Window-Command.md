@@ -29,6 +29,7 @@ l,r,u,d
 
 ## Example
 `window -e right RATIO` would be written `window /r -r RATIO` removing the need for an `--edge` option.
+
 `/R12bu` selects the up edge of the brother node of the second child of the first child of the root.
 
 # Behaviors
