@@ -2,7 +2,7 @@ The purpose of this draft is to examine how we might generalize the *window* com
 
 # Selector
 
-Format: `/[RF12pbe]+`.
+Format: `/[RF12pblrud]+`.
 
 ```
 R
@@ -23,9 +23,12 @@ p
 b
     brother
 
-e
-    edge
+l,r,u,d
+    left, right, up, down edge
 ```
+
+## Example
+`window -e right RATIO` would be written `window /r -r RATIO` removing the need for an `--edge` option.
 
 # Behaviors
 
