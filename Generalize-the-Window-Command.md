@@ -45,3 +45,37 @@ l,r,u,d
 
 
 ## Swapping
+
+
+# Other Selectors:
+## Path based
+Basically, treat the window tree as a filesystem (actually, you could make the interface a virtual filesystem but that's probably overkill...
+
+```
+.
+|-- 1
+|   |-- brother -> ../2
+|   |-- dir
+|   |   `-- right -> ../../2
+|   `-- edges
+|       |-- down
+|       |-- left
+|       |-- right
+|       `-- up
+|-- 2
+|   |-- brother -> ../1
+|   |-- dir
+|   |   `-- left -> ../../1
+|   `-- edges
+|       |-- down
+|       |-- left
+|       |-- right
+|       `-- up
+|-- dir
+`-- edges
+    |-- down
+    |-- left
+    |-- right
+    `-- up
+```
+
