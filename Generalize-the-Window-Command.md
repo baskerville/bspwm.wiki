@@ -41,6 +41,9 @@ l,r,u,d
 - Stacking: stack each leaf?
 - Behavior of `focus_follows_pointer`?
 
+## Preselection
+Instead of drawing the preselected region on the window border (which won't make sense if more that one window is *focused*) we will create preselection windows and draw to the background of those windows.  
+
 ## Transferring
 
 
