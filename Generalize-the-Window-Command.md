@@ -38,7 +38,7 @@ l,r,u,d
 
 - Clear the input focus.
 - Perform the border drawing instructions on all the leaves of the subtree.
-- Stacking: stack each leaf?
+- Don't perform any stacking operation.
 - Behavior of `focus_follows_pointer`?
 
 ## Preselection
