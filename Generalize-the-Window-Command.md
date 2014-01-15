@@ -2,7 +2,7 @@ The purpose of this draft is to examine how we might generalize the *window* com
 
 # Selector
 
-Format: `/[RF12pblrud]+`.
+Format: `/[RF12pblrud]+[:DESKTOP_SEL]`.
 
 ```
 R
