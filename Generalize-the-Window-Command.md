@@ -2,35 +2,36 @@ The purpose of this draft is to examine how we might generalize the *window* com
 
 # Selector
 
-Format: `/[RF12pblrud]+[:DESKTOP_SEL]`.
+Format: `[DESKTOP_SEL:](/DIR)+`.
+
 
 ```
-R
-    root
+/root
+	root
 
-F
-    focused node
+/focused
+	focused node
 
-1
-    first child
+/1
+	first child
 
-2
-    second child
+/2
+	second child
 
-p
-    parent
+/parent
+	parent
 
-b
-    brother
+/brother
+	brother
 
-l,r,u,d
-    left, right, up, down edge
+/{left,right,up,down}/{edge,child}
+	left, right, up or down edge or child
 ```
 
 ## Example
-`window -e right RATIO` would be written `window /r -r RATIO` removing the need for an `--edge` option.
+`window -e right RATIO` would be written `window /right/edge -r RATIO` removing the need for an `--edge` option.
 
-`/R12bu` selects the up edge of the brother node of the second child of the first child of the root.
+`/root/1/2/brother/up/edge` selects the up edge of the brother node of the second child of the first child of the root.
 
 # Behaviors
 
@@ -81,4 +82,3 @@ Basically, treat the window tree as a filesystem (actually, you could make the i
     |-- right
     `-- up
 ```
-
