@@ -12,10 +12,10 @@ Format: `[DESKTOP_SEL:](/DIR)+`.
 /focused
 	focused node
 
-/1
+/first
 	first child
 
-/2
+/second
 	second child
 
 /parent
