@@ -31,7 +31,7 @@ Format: `[DESKTOP_SEL:](/DIR)+`.
 ## Example
 `window -e right RATIO` would be written `window /right/edge -r RATIO` removing the need for an `--edge` option.
 
-`/root/1/2/brother/up/edge` selects the up edge of the brother node of the second child of the first child of the root.
+`/root/first/second/brother/up/edge` selects the up edge of the brother node of the second child of the first child of the root.
 
 # Behaviors
 
