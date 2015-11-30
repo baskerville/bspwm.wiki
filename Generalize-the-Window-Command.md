@@ -2,83 +2,32 @@ The purpose of this draft is to examine how we might generalize the *window* com
 
 # Selector
 
-Format: `[DESKTOP_SEL:](/DIR)+`.
-
-
 ```
-/root
-	root
+NODE_SEL := @[DESKTOP_SEL:]PATH
 
-/focused
-	focused node
+PATH := [/][MOVE](/MOVE)*
 
-/first
-	first child
-
-/second
-	second child
-
-/parent
-	parent
-
-/brother
-	brother
-
-/{left,right,up,down}/{edge,child}
-	left, right, up or down edge or child
+MOVE := first|second|parent|brother|DIR
 ```
 
-## Example
-`window -e right RATIO` would be written `window /right/edge -r RATIO` removing the need for an `--edge` option.
+Short notation (for the *query* command and events):
 
-`/root/first/second/brother/up/edge` selects the up edge of the brother node of the second child of the first child of the root.
+```
+@(01)*
+```
+
 
 # Behaviors
 
 ## Focusing
 
 - Clear the input focus.
-- Perform the border drawing instructions on all the leaves of the subtree.
+- Draw the focused border for all the descendant leaves of the selected node.
 - Don't perform any stacking operation.
 - Behavior of `focus_follows_pointer`?
 
 ## Preselection
+
 Instead of drawing the preselected region on the window border (which won't make sense if more that one window is *focused*) we will create preselection windows and draw to the background of those windows.  
 
-## Transferring
-
-
-## Swapping
-
-
-# Other Selectors:
-## Path based
-Basically, treat the window tree as a filesystem (actually, you could make the interface a virtual filesystem but that's probably overkill...
-
-```
-.
-|-- 1
-|   |-- brother -> ../2
-|   |-- dir
-|   |   `-- right -> ../../2
-|   `-- edges
-|       |-- down
-|       |-- left
-|       |-- right
-|       `-- up
-|-- 2
-|   |-- brother -> ../1
-|   |-- dir
-|   |   `-- left -> ../../1
-|   `-- edges
-|       |-- down
-|       |-- left
-|       |-- right
-|       `-- up
-|-- dir
-`-- edges
-    |-- down
-    |-- left
-    |-- right
-    `-- up
-```
+We shall use pseudo-transparency for the non-preselected area.
