@@ -13,7 +13,7 @@ MOVE := first|second|parent|brother|DIR
 Short notation (for the *query* command and events):
 
 ```
-@(01)*
+#(01)*
 ```
 
 
