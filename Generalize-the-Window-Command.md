@@ -21,9 +21,7 @@ MOVE := first|1|second|2|parent|brother|DIR
 
 ## Preselection
 
-Instead of drawing the preselected region on the window border (which won't make sense if more that one window is *focused*) we will create preselection windows and draw to the background of those windows.  
-
-We shall use pseudo-transparency for the non-preselected area.
+Instead of drawing the preselected region on the window border (which won't make sense if more that one window is *focused*) we will create preselection windows.
 
 ## Misc
 
