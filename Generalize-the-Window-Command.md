@@ -16,7 +16,6 @@ MOVE := first|1|second|2|parent|brother|DIR
 
 - Clear the input focus.
 - Draw the focused border for all the descendant leaves of the selected node.
-- Behavior of `focus_follows_pointer`?
 
 ## Preselection
 
