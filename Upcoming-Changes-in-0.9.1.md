@@ -72,7 +72,7 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 `desktop DESKTOP_SEL -E`                 | `node @DESKTOP_SEL:/ -E`
 `desktop DESKTOP_SEL -B`                 | `node @DESKTOP_SEL:/ -B`
 `desktop DESKTOP_SEL -C forward|backward`| `node @DESKTOP_SEL:/ -C forward|backward`
-`desktop DESKTOP_SEL --cancel-presel`    | `node @DESKTOP_SEL:/ -p cancel`
+`desktop DESKTOP_SEL --cancel-presel`    | `bspc query -N -d DESKTOP_SEL | xargs -I id -n 1 bspc node id -p cancel`
 `window -t floating`                     | `node -t ~floating`
 `query -W -w`                            | `query -N -n .leaf`
 `query -{T,H,S}`                         | `wm -d`
