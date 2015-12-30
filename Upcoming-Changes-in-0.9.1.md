@@ -34,6 +34,7 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 - `node --layer`.
 - `desktop --bubble`.
 - `wm {--add-monitor,--remove-monitor}`.
+- `monitor --rectangle`.
 
 # Removals
 
