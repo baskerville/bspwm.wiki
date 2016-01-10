@@ -30,6 +30,7 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 ## Settings
 
 - `single_monocle`.
+- `paddingless_monocle`.
 
 ## Commands
 
