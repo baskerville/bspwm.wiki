@@ -42,7 +42,7 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 ## Commands
 
 - `desktop --toggle`
-- `desktop --cancel-presel`
+- `desktop -c|--cancel-presel`
 - `control --toggle-visibility`.
 
 ## Settings
