@@ -16,20 +16,14 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 - The following desktop commands: `--rotate`, `--flip`, `--balance`, `--equalize`, `--circulate` are now node commands.
 - `query -T ...` outputs JSON.
 - `query -{M,D,N}`: the descriptor part of the selector is now optional (e.g.: `query -D -d .urgent`).
+- Many new modifiers were added, some were renamed. The opposite of a modifier is now expressed with the `!` prefix (e.g.: `like` becomes `same_class`, `unlike` becomes `!same_class`, etc.).
 - Modifiers can now be applied to any descriptor (e.g.: `query -N -n 0x80000d.floating`).
 - `wm -l` (previously `restore -T`) will now destroy the existing tree and restore from scratch instead of relying on existing monitors and desktops.
 - `subscribe` (previously `control --subscribe`) now accepts arguments and can receive numerous events from different domains (see the *EVENTS* section of the manual).
 - `rule -a`: it is now possible to specify the class name *and* instance name (e.g.: `rule -a Foo:bar`).
 - `presel_border_color` is now `presel_feedback_color`.
 - `bspwm -v` yields an accurate version.
-- Some selector modifiers have changed:
-
-0.9          | 0.9.1
--------------|------------------
-`.like`      | `.same_class`
-`.unlike`    | `!.same_class`
-`.manual`    | `!.automatic`
-`.unfocused` | `!.focused`
+- Selector modifier
 
 # Additions
 
@@ -50,7 +44,7 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 ## Commands
 
 - `desktop --toggle`
-- `desktop -c|--cancel-presel`
+- `desktop --cancel-presel`
 - `control --toggle-visibility`.
 
 ## Settings
