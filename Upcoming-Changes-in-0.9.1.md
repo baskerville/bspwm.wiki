@@ -22,6 +22,14 @@ All the commands that acted on leaves can now be applied on internal nodes (incl
 - `rule -a`: it is now possible to specify the class name *and* instance name (e.g.: `rule -a Foo:bar`).
 - `presel_border_color` is now `presel_feedback_color`.
 - `bspwm -v` yields an accurate version.
+- Some selector modifiers have changed:
+
+0.9          | 0.9.1
+-------------|------------------
+`.like`      | `.same_class`
+`.unlike`    | `!.same_class`
+`.manual`    | `!.automatic`
+`.unfocused` | `!.focused`
 
 # Additions
 
