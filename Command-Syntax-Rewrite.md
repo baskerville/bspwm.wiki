@@ -78,7 +78,7 @@ window  [WINDOW_SEL]    --focus|-f          [WINDOW_SEL]
 
 Returns a reasonable representation of the intersection of the requested type and target.
 
-*Note: `--history` and `--tree` are non-sensual when combined with `--window`*
+*Note: `--history` and `--tree` are nonsensical when combined with `--window`*
 
 ### Spec
 
