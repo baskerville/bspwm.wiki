@@ -264,7 +264,7 @@ Current                                 | New
 `list_monitors --quiet`                 | `query -M`
 `list_history`                          | `query -H -m`
 `list_windows`                          | `query -W`
-`list_rules`                            | `rules --list`
+`list_rules`                            | `rule --list`
 `presel DIR`                            | `window -p DIR`
 `presel DIR RATIO`                      | `window -p DIR -r RATIO`
 `cancel`                                | `window -p cancel`
