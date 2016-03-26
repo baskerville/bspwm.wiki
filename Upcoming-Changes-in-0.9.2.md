@@ -8,14 +8,8 @@
 
 ## Additions
 
-### Commands
-
 - `monitor -r|--remove`
 - `node -i|--insert-receptacle`
-
-### Modifiers
-
-- `window`
 
 ## Removals
 
