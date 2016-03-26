@@ -9,6 +9,7 @@
 ## Additions
 
 - `monitor -r|--remove`
+- `node -i|--insert-receptacle`
 
 ## Removals
 
