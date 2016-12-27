@@ -12,7 +12,7 @@ If your `.xinitrc` is written in `bash`, i.e. your first line is
 
 your need to add the line
 
-    export SXHDK_SHELL='/usr/bin/sh'
+    export SXHKD_SHELL='/usr/bin/sh'
 
 before the lines starting `sxhkd` and `bspwm`.
 
