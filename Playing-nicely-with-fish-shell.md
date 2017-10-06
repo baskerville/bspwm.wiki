@@ -28,7 +28,7 @@ you need to add the line
 before the lines starting `sxhkd` and `bspwm`
 
 # sxhkdrc
-Add this line to your `sxkhdrc`(in `~/.config/sxhkd/sxhhkdrc`):
+Add this line to your `sxkhdrc`(in `~/.config/sxhkd/sxhkdrc`):
 
     #!/usr/bin/env sh
 
