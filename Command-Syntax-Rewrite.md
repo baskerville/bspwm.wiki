@@ -300,7 +300,7 @@ Current                                 | New
 `add DESKTOP_NAME...`                   | `monitor -a DESKTOP_NAME...`
 `add_in MONITOR_NAME DESKTOP_NAME...`   | `monitor MONITOR -a DESKTOP_NAME...`
 `rename_monitor CURRENT_NAME NEW_NAME`  | `monitor CURRENT_NAME -n NEW_NAME`
-`renmae CURRENT_NAME NEW_NAME`          | `desktop CURRENT_NAME -n NEW_NAME`
+`rename CURRENT_NAME NEW_NAME`          | `desktop CURRENT_NAME -n NEW_NAME`
 `remove_desktop DESKTOP_NAME...`        | `monitor -r DESKTOP_NAME...`
 `send_desktop_to MONITOR [--follow]`    | `desktop -m MONITOR [-f]`
 `cycle_monitor CYCLE`                   | `monitor -f CYCLE`
