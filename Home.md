@@ -6,7 +6,7 @@ If you're using Arch Linux, install `bspwm-git` from AUR for the latest version 
 This guide will install both bspwm and sxhkd as they go hand-in-hand.
 ### Dependencies
 - Arch Linux: `$ sudo pacman -S libxcb xcb-util xcb-util-wm xcb-util-keysyms`
-- Fedora: `$ sudo dnf install libxcb xcb-util xcb-util-wm xcb-util-keysyms`
+- Fedora: `$ sudo dnf install libxcb xcb-util xcb-util-wm xcb-util-keysyms libxcb-devel xcb-util-wm-devel xcb-util-keysyms-devel xcb-util-devel`
 - Ubuntu/Debian: `$ sudo apt-get install libxcb-xinerama0-dev libxcb-icccm4-dev libxcb-randr0-dev libxcb-util0-dev libxcb-ewmh-dev libxcb-keysyms1-dev libxcb-shape0-dev`
 
 
