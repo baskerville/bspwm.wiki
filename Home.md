@@ -27,8 +27,8 @@ $ cd ../sxhkd && sudo make uninstall
 You'll need to copy the example configurations to your ~/.config folder. Ensure ~/.config/bspwm/bspwmrc is executable.
 ```bash
 $ mkdir -p ~/.config/{bspwm,sxhkd}
-$ cp /usr/local/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/
-$ cp /usr/local/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/
+$ cp /usr/share/doc/bspwm/examples/bspwmrc ~/.config/bspwm/
+$ cp /usr/share/doc/bspwm/examples/sxhkdrc ~/.config/sxhkd/
 $ chmod u+x ~/.config/bspwm/bspwmrc
 ```
 
